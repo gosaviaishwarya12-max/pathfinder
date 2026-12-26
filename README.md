@@ -126,3 +126,11 @@ https://github.com/gosaviaishwarya12-max/pathfinder
 
 ### Pathfinder
 *Visualize the journey. Understand the algorithm.*
+
+## Project Screenshots
+
+### Main Interface
+![Pathfinder Main Interface](screenshots/Screenshot%202026-12-26%20113934.png)
+
+### Pathfinding Result
+![Pathfinding Result](screenshots/Screenshot%202026-12-26%20114042.png)
