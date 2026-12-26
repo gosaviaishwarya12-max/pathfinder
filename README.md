@@ -17,6 +17,9 @@ Users can interact with a grid-based environment, create obstacles and visualize
 
 The application demonstrates how algorithms explore different nodes and navigate around obstacles to reach the destination.
 
+🌐 **Live Demo:** [Open Pathfinder](https://pathfinder-one-ochre.vercel.app)
+
+
 ## ✨ Features
 
 - **Multiple Pathfinding Algorithms:** Explore different pathfinding approaches through visualization.
