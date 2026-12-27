@@ -137,3 +137,9 @@ https://github.com/gosaviaishwarya12-max/pathfinder
 
 ### Pathfinding Result
 ![Pathfinding Result](screenshots/Screenshot%202026-12-26%20114042.png)
+
+### Grid with Obstacles
+![Grid with Obstacles](screenshots/grid-with-obstacles.png)
+
+### Grid with Start and Goal Positions
+![Grid with Start and Goal](screenshots/grid-with-start-goal.png)
